@@ -1,1 +1,6 @@
 .vs/
+# Visual Studio / build outputs
+*.user
+[Bb]in/
+[Oo]bj/
+packages/
