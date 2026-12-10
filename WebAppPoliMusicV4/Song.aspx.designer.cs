@@ -15,6 +15,11 @@ namespace WebAppPoliMusicV4
     {
 
         /// <summary>
+        /// Control gridViewSongRestXml.
+        /// </summary>
+        protected global::System.Web.UI.WebControls.GridView gridViewSongRestXml;
+
+        /// <summary>
         /// Control gridViewSong.
         /// </summary>
         protected global::System.Web.UI.WebControls.GridView gridViewSong;
