@@ -1,0 +1,24 @@
+@host = http://localhost:5258
+
+### CREATE
+POST {{host}}/api/songs
+Content-Type: application/json
+
+{ "name": "Sunny", "path": "~/songFiles/bensound-sunny.mp3", "plays": 0 }
+
+### READ
+GET {{host}}/api/songs
+Accept: application/json
+
+### READ por Id
+GET {{host}}/api/songs/1
+Accept: application/json
+
+### UPDATE
+PUT {{host}}/api/songs/1
+Content-Type: application/json
+
+{ "name": "Adventure", "path": "~/songFiles/bensound-adventure.mp3", "plays": 10 }
+
+### DELETE
+DELETE {{host}}/api/songs/7
